@@ -1,6 +1,6 @@
 # Сборка и выпуск VAHTA из закрытого репозитория с кодом.
-# Здесь — только выпуски: код берётся при сборке по токену SOURCE_REPO_TOKEN (секрет этого репозитория,
-# только чтение кода). Журналы сборки публичные: в них нет секретов и конфигураций, но видны имена файлов и тестов.
+# Здесь — только выпуски: код берётся при сборке по секрету этого репозитория — SOURCE_SSH_KEY (ключ развёртывания
+# репозитория кода, только чтение; предпочтительно) или SOURCE_REPO_TOKEN (токен с доступом к коду). Журналы сборки публичные: в них нет секретов и конфигураций, но видны имена файлов и тестов.
 # Запуск — вручную (Actions → Release → Run workflow): тег выпуска и коммит или ветка кода.
 name: Release
 
@@ -42,7 +42,8 @@ jobs:
         with:
           repository: Dischev/VPNManager
           ref: ${{ inputs.source_ref }}
-          token: ${{ secrets.SOURCE_REPO_TOKEN }}
+          ssh-key: ${{ secrets.SOURCE_SSH_KEY }}
+          token: ${{ secrets.SOURCE_REPO_TOKEN || github.token }}
           path: src
           persist-credentials: false
       - uses: actions/setup-dotnet@v6
