@@ -1,0 +1,16 @@
+{
+  "version": 1,
+  "addons": [
+    {
+      "id": "browser",
+      "name": "Браузер",
+      "version": "153.0.8010",
+      "url": "https://github.com/uazo/cromite/releases/download/v153.0.8010.37-11507ac1061b5ea227806f5e84db5a57df6ccf6a/chrome-win.zip",
+      "sha256": "c95d1c679142a421df7de2cab090539ccb4158f69410dc1878735fb8f60e0fab",
+      "size": 204392488,
+      "archive": "zip",
+      "entry": "chrome-win/chrome.exe",
+      "minVahta": "1.6.0"
+    }
+  ]
+}
