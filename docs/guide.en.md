@@ -90,8 +90,9 @@ A separate browser that goes online only through VAHTA and only to allowed sites
 1. Turn the tunnel on: the browser is downloaded only through it. “Browser” → “Install”.
 2. Enter domains in “Allowed sites” and choose “Apply list”. Subdomains are included; an empty list blocks everything.
 3. “Open browser”. If a page loads partially, look at “Did not open”: it lists the domains the page was missing.
+4. “What sites see” (while the browser is open) measures this in the browser itself: the address, time zone, language and computer traits, and marks what does not match the exit country.
 
-Without the tunnel the browser has no network. The time zone follows the exit country, and so does the language until you choose another one; if the country is unknown, they are UTC and English. History, tabs and cache are erased on closing; site logins and downloads remain. Whatever could not be erased at once is erased before the next start. The browser does not hide you from the allowed sites themselves and does not promise anonymity: for example, a separate background script of a page may see the real time zone of the computer.
+Without the tunnel the browser has no network. It does not open links to other programs (mail, Telegram, torrents) or files from disk: other programs or Windows itself would go online for them, bypassing it. The time zone follows the exit country, and so does the language until you choose another one; if the country is unknown, they are UTC and English. History, tabs, cache and form entries are erased on closing; site logins and downloads remain. Each exit country has its own logins: change the country and you sign in again, return and the previous login is still there. If the country is unknown, the logins of that session are not kept. Whatever could not be erased at once is erased before the next start. The browser does not hide you from the allowed sites themselves and does not promise anonymity.
 
 ## Sandbox
 
@@ -108,7 +109,7 @@ While the sandbox is running, other WSL distributions have no network, and start
 
 ## Updates and rollback
 
-“Settings” → “Check for updates”: VAHTA, cores, lists and add-ons in one window. “What's new” and “Skip this version” are there too. Starting with 2.0, only the changed part of the program is downloaded when possible; otherwise it is the full archive.
+“Settings” → “Check for updates”: VAHTA, cores, lists and add-ons in one window. You can close it before the update ends: the progress is shown in the menu on the left, and a click brings the window back. “What's new” and “Skip this version” are there too. Starting with 2.0, only the changed part of the program is downloaded when possible; otherwise it is the full archive.
 
 If you do not like a new version, the same window offers a return to the previous one while its copy is intact. Cores are returned in “Settings” with “Revert” while the tunnel is off.
 
