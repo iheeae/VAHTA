@@ -1,0 +1,17 @@
+{
+  "version": 1,
+  "serial": 1,
+  "addons": [
+    {
+      "id": "browser",
+      "name": "Браузер",
+      "version": "159.8154.115",
+      "url": "https://github.com/askanen/kromite/releases/download/v159.0.8154.115-ba8a7a90d3d25c769713bd4342333195cd59cfb1/chrome-win.zip",
+      "sha256": "14ae9ddaf30c5723fb13231e8bfeba038c20140ec569f41f8642650e6abff607",
+      "size": 259526274,
+      "archive": "zip",
+      "entry": "chrome-win/chrome.exe",
+      "minVahta": "2.1.1"
+    }
+  ]
+}
